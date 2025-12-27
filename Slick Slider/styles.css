@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    font-family: "Montserrat", sans-serif;
+}
+
+.footer-heading{
+    padding-left: 100px !important;
+    font-size: clamp(14px,1.5vw,20px);
+    letter-spacing: 6px;
+    font-weight: bold;
+}
+
+.footer-middle-content{
+    padding-left: 100px;
+}
+
+.link{
+    letter-spacing: 1px;
+    font-size: clamp(12px,1.2vw,16px)
+}
+
+.address{
+    letter-spacing: 1px;
+    font-size: clamp(12px,1.2vw,16px)
+}
+
+
+.subscribe-heading{
+    font-size: clamp(14px,1.3vw,18px);
+    letter-spacing: 2px;
+}
+
+.subscribe-text{
+    font-size: clamp(12px,1.2vw,16px);
+    letter-spacing: 1px;
+}
+
+.subscribe-form{
+    font-size: 16px;
+}
+
+.subscribe-form .inuput{
+    
+}
+
+.subscribe-form .subscribe-button{
+    
+}
+
+
+
+.copy-right{
+    padding-left: 100px;
+}
+
+.social-links i{
+    font-size: 20px;
+    
+}
+
+.input input:focus,.input input:active{
+    border: none;
+    box-shadow: none;
+
+}
+
+.input input{
+    height: 40px;
+    width: 240px;
+    border-radius:8px;
+}
+
+.subscribe-button {
+    height: 45px !important;
+    width: 125px;
+    background-color:black
+}
+.form-check-box p{
+ letter-spacing: 1px;
+}
+
+.form-check-box input{
+ border: none;
+ box-shadow: none;
+ 
+}
